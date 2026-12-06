@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BugTrace Local - 免费本地代码缺陷扫描工具</title>
+  <meta name="description" content="BugTrace Local 是免费的本地代码缺陷扫描工具，支持 JavaScript、TypeScript、Python、Java 单文件和项目目录扫描。">
+  <meta name="keywords" content="BugTrace Local,代码扫描,代码审查,静态分析,漏洞扫描,JavaScript,Python,Java">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://yq-boop.github.io/bugtrace/">
+  <link rel="icon" href="https://yq-boop.github.io/bugtrace/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { color-scheme: light; --ink:#20252b; --muted:#65707b; --line:#d8dee4; --blue:#1f6feb; --bg:#f4f6f8; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:"Segoe UI Variable","Noto Sans SC","Microsoft YaHei UI",sans-serif; }
+    main { width:min(860px,calc(100% - 32px)); margin:48px auto; }
+    .card { padding:40px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+    .brand { display:flex; align-items:center; gap:12px; }
+    .brand img { width:44px; height:44px; border-radius:10px; }
+    .brand strong { font-size:20px; }
+    h1 { max-width:15em; margin:34px 0 14px; font-size:clamp(30px,5vw,46px); line-height:1.15; letter-spacing:-.03em; }
+    p { color:var(--muted); font-size:16px; line-height:1.8; }
+    .actions { display:flex; gap:10px; flex-wrap:wrap; margin:26px 0 32px; }
+    .button { display:inline-flex; align-items:center; min-height:42px; padding:0 16px; border:1px solid var(--line); border-radius:6px; color:var(--ink); font-weight:650; text-decoration:none; }
+    .primary { border-color:var(--blue); background:var(--blue); color:#fff; }
+    ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px 24px; padding:22px 0 0 20px; border-top:1px solid var(--line); color:#48525c; line-height:1.6; }
+    footer { margin-top:22px; color:var(--muted); font-size:12px; text-align:center; }
+    footer a { color:var(--muted); }
+    @media (max-width:600px) { main { margin:16px auto; } .card { padding:24px 18px; } ul { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <div class="brand">
+        <img src="https://yq-boop.github.io/bugtrace/icons/icon-192.png" alt="BugTrace 图标">
+        <strong>BugTrace Local</strong>
+      </div>
+      <h1>免费的本地代码缺陷扫描工具</h1>
+      <p>检查 JavaScript、TypeScript、Python 和 Java 中的安全漏洞、可靠性问题与常见质量风险。代码只在设备本地处理，不上传服务器。</p>
+      <div class="actions">
+        <a class="button primary" href="https://yq-boop.github.io/bugtrace/">打开 BugTrace</a>
+        <a class="button" href="https://github.com/YQ-BOOP/bugtrace">查看 GitHub</a>
+        <a class="button" href="https://yq-boop.github.io/bugtrace/privacy.html">隐私说明</a>
+      </div>
+      <ul>
+        <li>单文件与项目目录扫描</li>
+        <li>支持三种开发语言</li>
+        <li>字符串和注释误报抑制</li>
+        <li>问题定位与修复示例</li>
+        <li>Markdown 报告导出</li>
+        <li>可安装 PWA 与离线使用</li>
+      </ul>
+    </article>
+    <footer>BugTrace Local · <a href="https://github.com/YQ-BOOP/bugtrace/releases/tag/v0.4.0">v0.4.0</a></footer>
+  </main>
+</body>
+</html>
